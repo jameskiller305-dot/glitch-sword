@@ -315,7 +315,7 @@ public final class UltimateAnimation {
             long pick = times[RND.nextInt(times.length)];
             for (Player v : viewers) v.setPlayerTime(pick, false);
         } else if (t % 8 == 4) {
-            long base = (long) (6000 + 6700 * Math.min(1.0, f * 3.0));
+            long timeBase = (long) (6000 + 6700 * Math.min(1.0, f * 3.0));
             for (Player v : viewers) v.setPlayerTime(base, false);
         }
 
