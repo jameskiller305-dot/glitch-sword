@@ -316,7 +316,7 @@ public final class UltimateAnimation {
             for (Player v : viewers) v.setPlayerTime(pick, false);
         } else if (t % 8 == 4) {
             long timeBase = (long) (6000 + 6700 * Math.min(1.0, f * 3.0));
-            for (Player v : viewers) v.setPlayerTime(base, false);
+            for (Player v : viewers) v.setPlayerTime(timeBase, false);
         }
 
         // --- the last half second: the screen turns into a real red screen
